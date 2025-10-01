@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "title": "Average Monthly Household Expenditure in Malaysia (2022)",
+  "title": "Average Monthly Household Expenditure Across Households in Malaysia (2022)",
   "width": 800,
   "height": 300,
   "projection": {"type": "mercator"},
@@ -43,7 +43,7 @@
         "color": {
           "field": "expenditure_mean",
           "type": "quantitative",
-          "title": "Average expenditure per household (RM)",
+          "title": "Average expenditure (RM)",
           "scale": {
             "type": "threshold",
             "domain": [3000,4000,5000,6000,7000,8000,9000],
